@@ -19,6 +19,7 @@ type SectorData = {
   heroSubheadline: string;
   heroCta: string;
   heroTrustCue?: string;
+  heroOutcome: string;
   whoTitle: string;
   whoItems: string[];
   problemTitle: string;
