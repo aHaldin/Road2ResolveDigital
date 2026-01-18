@@ -12,6 +12,7 @@ export const NAV_LINKS = [
   { label: "Home", href: "/" },
   { label: "Specialisations", href: "/#specialisations" },
   { label: "How it works", href: "/#how-it-works" },
+  { label: "Google Profile Care", href: "/google-profile-care" },
   { label: "Healthcare", href: "/healthcare" },
   { label: "Professional services", href: "/professional-services" },
   { label: "Wellness", href: "/wellness" }
@@ -33,6 +34,21 @@ export const MAIN_PAGE = {
   whatWeDoBody:
     "We help businesses maintain a consistent, professional online presence without noise, trends, or pressure. Everything is planned, reviewed, and handled properly.",
   whatWeDoAnchor: "So you can focus on your work - not what to post next.",
+  gbpTitle: "Google Business Profile Care",
+  gbpIntro: [
+    "When customers search for your business on Google or Maps, your Google Business Profile is often the final decision point before they get in touch.",
+    "We help local businesses keep this profile active, accurate, and professional - without the stress of managing it themselves."
+  ],
+  gbpIncludes: [
+    "Regular Google Business Profile updates",
+    "Professional replies to customer reviews",
+    "Photo uploads and profile freshness",
+    "Accurate business information and service details"
+  ],
+  gbpWho: "Ideal for healthcare, wellbeing, and local service businesses where trust and reassurance matter.",
+  gbpPrice: "£200 per month",
+  gbpPriceNote: "Ongoing Google Business Profile care with no long-term contract.",
+  gbpCta: "Get in touch",
   specialisationsTitle: "Who we specialise in",
   specialisationsIntro:
     "We intentionally work with a small number of sectors so we can communicate appropriately, responsibly, and effectively.",

@@ -104,6 +104,48 @@ export default function MainLandingPage() {
           </Reveal>
         </Section>
 
+        <Section id="gbp-care" className="border-t border-ink-800">
+          <SectionHeading title={MAIN_PAGE.gbpTitle} />
+          <div className="mt-6 grid gap-6 lg:grid-cols-[1.2fr_0.8fr]">
+            <div>
+              <Reveal>
+                <p className={`${THEME.typography.body} ${THEME.colors.muted}`}>
+                  {MAIN_PAGE.gbpIntro[0]}
+                </p>
+              </Reveal>
+              <Reveal className="reveal-delay-1">
+                <p className={`mt-4 ${THEME.typography.body} ${THEME.colors.muted}`}>
+                  {MAIN_PAGE.gbpIntro[1]}
+                </p>
+              </Reveal>
+              <Reveal className="reveal-delay-2">
+                <ul className="mt-6 space-y-2 text-sm text-sand-200">
+                  {MAIN_PAGE.gbpIncludes.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </Reveal>
+              <Reveal className="reveal-delay-2">
+                <p className="mt-5 text-sm text-sand-200">{MAIN_PAGE.gbpWho}</p>
+              </Reveal>
+            </div>
+            <Reveal className="reveal-delay-1">
+              <Card className="flex h-full flex-col justify-between p-6" hoverable={false}>
+                <div>
+                  <p className="text-xl font-semibold text-sand-50">{MAIN_PAGE.gbpPrice}</p>
+                  <p className="mt-3 text-sm text-sand-200">{MAIN_PAGE.gbpPriceNote}</p>
+                </div>
+                <a
+                  href="#cta"
+                  className="mt-6 inline-flex items-center justify-center rounded-full bg-accent-500 px-5 py-2 text-sm font-semibold text-ink-900 shadow-soft transition hover:bg-accent-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-500"
+                >
+                  {MAIN_PAGE.gbpCta}
+                </a>
+              </Card>
+            </Reveal>
+          </div>
+        </Section>
+
         <Section id="specialisations">
           <SectionHeading
             title={MAIN_PAGE.specialisationsTitle}

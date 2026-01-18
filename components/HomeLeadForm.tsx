@@ -2,7 +2,12 @@
 
 import { useLeadForm } from "../lib/useLeadForm";
 
-export default function HomeLeadForm() {
+type HomeLeadFormProps = {
+  sector?: string;
+  sourcePage?: string;
+};
+
+export default function HomeLeadForm({ sector = "general", sourcePage = "/" }: HomeLeadFormProps) {
   const { formData, setFormData, state, error, handleSubmit, setState } = useLeadForm({
     initialValues: {
       name: "",
@@ -20,8 +25,8 @@ export default function HomeLeadForm() {
       businessName: values.business,
       typeOfBusiness: values.businessType,
       message: values.message,
-      sector: "general",
-      sourcePage: "/",
+      sector,
+      sourcePage,
       hp: values.hp
     })
   });
